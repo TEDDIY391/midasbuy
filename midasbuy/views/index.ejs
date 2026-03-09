@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Midasbuy Clone</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <h1>MIDASBUY</h1>
+    <div class="official">Rasmiy Do'kon</div>
+</div>
+
+<% if (user) { %>
+    <p>Xush kelibsiz, <%= user %>! <a href="/logout">Chiqish</a></p>
+<% } else { %>
+    <p><a href="/register">Ro'yxatdan o'tish</a> | <a href="/login">Kirish</a></p>
+<% } %>
+
+<div class="id-section">
+    <input type="text" placeholder="Player ID">
+    <button>Player ID tekshirish</button>
+</div>
+
+<div class="products">
+    <div class="card">
+        <div class="uc">60 UC</div>
+        <div class="price">$1.00</div>
+        <button>Sotib olish</button>
+    </div>
+    <div class="card popular">
+        <div class="badge">Ommabop</div>
+        <div class="uc">325 UC</div>
+        <div class="price">$5.00</div>
+        <button>Sotib olish</button>
+    </div>
+    <div class="card">
+        <div class="uc">660 UC</div>
+        <div class="price">$10.00</div>
+        <button>Sotib olish</button>
+    </div>
+    <div class="card">
+        <div class="uc">1800 UC</div>
+        <div class="price">$25.00</div>
+        <button>Sotib olish</button>
+    </div>
+</div>
+
+</body>
+</html>

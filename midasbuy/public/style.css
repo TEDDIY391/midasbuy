@@ -1,0 +1,129 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f0c29,#1a1a3d,#16213e);
+color:white;
+min-height:100vh;
+}
+
+.top-bar{
+text-align:center;
+padding:40px 20px 20px 20px;
+}
+
+.top-bar h1{
+font-size:38px;
+letter-spacing:2px;
+}
+
+.official{
+display:inline-block;
+margin-top:10px;
+background:#00c6ff;
+padding:6px 15px;
+border-radius:20px;
+font-size:14px;
+}
+
+.id-section{
+display:flex;
+justify-content:center;
+gap:15px;
+margin:30px 0;
+}
+
+.id-section input{
+width:280px;
+padding:14px;
+border:none;
+border-radius:30px;
+background:#1f2a48;
+color:white;
+font-size:14px;
+}
+
+.id-section button{
+padding:14px 25px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+}
+
+.id-section button:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px #00c6ff;
+}
+
+.products{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:20px;
+}
+
+.card{
+background:#1b2747;
+width:240px;
+padding:30px 20px;
+border-radius:20px;
+text-align:center;
+position:relative;
+transition:0.3s;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #00c6ff;
+}
+
+.uc{
+font-size:26px;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.price{
+color:#f1c40f;
+font-size:18px;
+margin-bottom:15px;
+}
+
+.card button{
+padding:10px 20px;
+border:none;
+border-radius:25px;
+background:#00c6ff;
+color:white;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+}
+
+.card button:hover{
+background:#0072ff;
+}
+
+.popular{
+border:2px solid #00c6ff;
+}
+
+.badge{
+position:absolute;
+top:-10px;
+right:-10px;
+background:#ff4757;
+padding:5px 10px;
+border-radius:20px;
+font-size:12px;
+}

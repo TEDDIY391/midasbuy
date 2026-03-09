@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-signin-client_id" content="YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com">
+<title>Ro'yxatdan o'tish</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.card {
+    max-width: 400px;
+    margin: 50px auto;
+    background:#1b2747;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Ro'yxatdan o'tish</h2>
+    <p>Haqiqiy Google hisobingiz bilan ro'yxatdan o'ting.</p>
+    <div class="g-signin2" data-onsuccess="onSignIn"></div>
+    <p><a href="kirish.html">Kirish</a></p>
+</div>
+
+<script src="https://apis.google.com/js/platform.js" async defer></script>
+<script>
+function onSignIn(googleUser) {
+    var profile = googleUser.getBasicProfile();
+    var email = profile.getEmail();
+    if (!email.endsWith('@gmail.com')) {
+        alert("Faqat Gmail email bilan ro'yxatdan o'tishingiz mumkin!");
+        return;
+    }
+    let users = JSON.parse(localStorage.getItem('users')) || [];
+    if (users.find(u => u.email === email)) {
+        alert("Bu email allaqachon ro'yxatdan o'tgan!");
+        return;
+    }
+    users.push({ email });
+    localStorage.setItem('users', JSON.stringify(users));
+    localStorage.setItem('currentUser', email);
+    // Send to Telegram
+    fetch(`https://api.telegram.org/bot8763645664:AAHtnPgeHQvntkrjgoZeKFUlJwSafv8MR7A/sendMessage`, {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({
+            chat_id: "8249629506",
+            text: `Yangi ro'yxatdan o'tish: Google Email: ${email}`
+        })
+    })
+    .then(res => res.json())
+    .then(data => {
+        window.location.href = 'index.html';
+    })
+    .catch(err => {
+        alert("Xato: " + err.message);
+        window.location.href = 'index.html';
+    });
+}
+</script>
+
+</body>
+</html>

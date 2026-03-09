@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Midasbuy Clone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <h1>MIDASBUY</h1>
+    <div class="official">Rasmiy Do'kon</div>
+</div>
+
+<div class="id-section">
+    <input type="text" id="playerId" placeholder="Player ID">
+    <button onclick="checkId()">Player ID tekshirish</button>
+</div>
+
+<div class="products">
+    <div class="card">
+        <div class="uc">60 UC</div>
+        <div class="price">$1.00</div>
+        <button onclick="buy(60)">Sotib olish</button>
+    </div>
+    <div class="card popular">
+        <div class="badge">Ommabop</div>
+        <div class="uc">325 UC</div>
+        <div class="price">$5.00</div>
+        <button onclick="buy(325)">Sotib olish</button>
+    </div>
+    <div class="card">
+        <div class="uc">660 UC</div>
+        <div class="price">$10.00</div>
+        <button onclick="buy(660)">Sotib olish</button>
+    </div>
+    <div class="card">
+        <div class="uc">1800 UC</div>
+        <div class="price">$25.00</div>
+        <button onclick="buy(1800)">Sotib olish</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
